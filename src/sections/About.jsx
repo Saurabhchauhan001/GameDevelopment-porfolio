@@ -15,8 +15,8 @@ const About = () => {
 
     const handleDownloadResume = () => {
         const link = document.createElement('a');
-        link.href = '/Saurabh_Chauhan_Resume.txt';
-        link.download = 'Saurabh_Chauhan_Resume.txt';
+        link.href = '/resume.pdf';
+        link.download = 'Saurabh_Chauhan_Resume.pdf';
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);

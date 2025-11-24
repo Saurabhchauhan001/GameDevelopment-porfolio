@@ -1,0 +1,8 @@
+@import './styles/theme.css';
+
+/* Additional global overrides if needed */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  min-height: 100vh;
+}

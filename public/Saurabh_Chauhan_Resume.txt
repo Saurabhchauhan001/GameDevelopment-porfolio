@@ -1,0 +1,47 @@
+SAURABH CHAUHAN
+Game Developer | Unity Specialist
+
+Email: saurabhrakeshcahuahan@gmail.com
+Phone: +91 9628636940
+GitHub: github.com/Saurabhchauhan001
+
+SUMMARY
+Passionate Game Developer with expertise in Unity, C#, and modern web technologies. 
+Specialized in creating immersive gaming experiences with a focus on gameplay mechanics, 
+performance optimization, and polished user interfaces.
+
+SKILLS
+• Game Development: Unity 3D/2D, C#, Game Design
+• Web Development: React.js, JavaScript, HTML/CSS
+• Tools: Git, Visual Studio, VS Code
+• Specialties: Gameplay Mechanics, Performance Optimization, UI/UX Design
+
+PROJECTS
+
+2D Platformer Game (Mario Style)
+• Developed a classic 2D platformer with custom physics engine
+• Implemented enemy AI and multiple challenging levels
+• Technologies: Unity, C#, 2D Physics
+
+Flappy Bird Clone
+• Created an infinite runner game with procedural level generation
+• Implemented high-score system and mobile controls
+• Technologies: Unity, C#, Mobile Development
+
+WWE Fighting Game
+• Built a 3D fighting game with complex combat mechanics
+• Developed animation system and local multiplayer support
+• Technologies: Unity, 3D Animation, Combat System
+
+Tic Tac Toe (Web)
+• Developed a modern web-based game with AI opponent
+• Implemented Minimax algorithm for intelligent gameplay
+• Technologies: React, JavaScript, AI Algorithms
+
+EDUCATION
+[Your Education Details Here]
+
+CONTACT
+Portfolio: [Your Portfolio URL]
+LinkedIn: [Your LinkedIn]
+GitHub: github.com/Saurabhchauhan001

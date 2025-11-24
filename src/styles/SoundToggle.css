@@ -1,0 +1,38 @@
+.sound-toggle {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    color: var(--text-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.sound-toggle:hover {
+    background: var(--neon-purple);
+    border-color: var(--neon-purple);
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(188, 19, 254, 0.5);
+}
+
+.sound-toggle:active {
+    transform: scale(0.95);
+}
+
+@media (max-width: 768px) {
+    .sound-toggle {
+        bottom: 1rem;
+        right: 1rem;
+        width: 45px;
+        height: 45px;
+    }
+}
